@@ -1,1 +1,0 @@
-horas empleadas en cada cosa
