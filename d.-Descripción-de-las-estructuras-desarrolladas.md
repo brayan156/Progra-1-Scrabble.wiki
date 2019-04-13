@@ -6,7 +6,7 @@ _**Árbol Binario:**_ Es una estructura de datos, en que cada nodo tendrá únic
 ![](https://www.cdn.geeksforgeeks.org/wp-content/uploads/binary-tree-to-DLL.png)                                     
 En el presente proyecto esta estructura de datos fue empleada, a la hora de almacenar el lemario de la lengua española de 80000 palabras, por esta etimología se empleara un árbol binario de búsqueda, ya que si se empleara otra estructura de datos vista en clase como la lista simple, estas generaran un gran tiempo de búsqueda de una palabra y esto no es deseado a la hora que se esté jugando el juego, por esta razón se empleó un árbol binario.                                      
  
-Matriz: Es una zona de almacenamiento contiguo en memoria, donde contiene una serie de elementos del mismo tipo, donde esto en java se crea como un array dentro de otro array, para llegar a almacenar datos o elementos, que no varían es sus cantidades.
+_**Matriz_**: Es una zona de almacenamiento contiguo en memoria, donde contiene una serie de elementos del mismo tipo, donde esto en java se crea como un array dentro de otro array, para llegar a almacenar datos o elementos, que no varían es sus cantidades.
 
 A raíz de este concepto se emplea una matriz 15x15, donde en la ejecución se emplea para almacenar las letras que se ingresan en la pantalla de juego y está a la vez me reconoce las palabras ingresadas por el jugador de la partida y le indique a otro método si esa palabra es correcta. 
                  
