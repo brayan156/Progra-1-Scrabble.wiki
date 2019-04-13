@@ -1,1 +1,1 @@
-paln
+plan
