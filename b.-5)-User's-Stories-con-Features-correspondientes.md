@@ -1,5 +1,5 @@
 ## **1. Pantalla Registro.**
-_### Yo como jugador quiero una pantalla de inicio para registrarme._
+### _Yo como jugador quiero una pantalla de inicio para registrarme._
 ## **2. Be Host.**
 ### Yo como jugador quiero crear una partida para ser el anfitrión.
 ## **3. Número Jugadores.**
