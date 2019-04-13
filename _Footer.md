@@ -1,1 +1,0 @@
-Letras: hay algunos problemas con algunas letras especiales como la letra Ñ que al no estar en el inglés es cambiada por otros signos y puede provocar errores al validar
