@@ -7,7 +7,7 @@ _**Árbol Binario:**_ Es una estructura de datos, en que cada nodo tendrá únic
 En el presente proyecto esta estructura de datos fue empleada, a la hora de almacenar el lemario de la lengua española de 80000 palabras, por esta etimología se empleara un árbol binario de búsqueda, ya que si se empleara otra estructura de datos vista en clase como la lista simple, estas generaran un gran tiempo de búsqueda de una palabra y esto no es deseado a la hora que se esté jugando el juego, por esta razón se empleó un árbol binario.                                      
  
 _**Matriz**_: Es una zona de almacenamiento contiguo en memoria, donde contiene una serie de elementos del mismo tipo, donde esto en java se crea como un array dentro de otro array, para llegar a almacenar datos o elementos, que no varían es sus cantidades.
-![](https://montealegreluis.com/logica-programacion/docs/images/matriz.png)                                         
-
-A raíz de este concepto se emplea una matriz 15x15, donde en la ejecución se emplea para almacenar las letras que se ingresan en la pantalla de juego y está a la vez me reconoce las palabras ingresadas por el jugador de la partida y le indique a otro método si esa palabra es correcta. 
-                 
+![](https://montealegreluis.com/logica-programacion/docs/images/matriz.png)                                           
+_**Lista**_ Simple: Es una estructura de datos mas simple que existen, ya que sirven para almacenar información, donde estas están formadas por nodos y cada elemento de esta poseen solo una referencia y un solo enlace, que es con el elemento que se encuentra adelante de este.                                                                                     
+![](https://www.geeksforgeeks.org/wp-content/uploads/gq/2013/03/Linkedlist.png)                                          
+En el proyecto esta fue empleada para una variedad de funciones de almacenamiento, como por ejemplo una lista simple que me almacena todos los datos de los jugadores , como su nombre, su puntaje la cantidad de fichas que tiene, etc. También se encuentra la lista ficha que esta almacena todos los atributos y datos relevantes que tienen las fichas de cada jugador y por último se encuentra la ficha palabra que almacena datos relevantes de cada palabra que ser forma en el juego.
