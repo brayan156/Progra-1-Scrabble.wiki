@@ -22,7 +22,7 @@ _Yo como jugador quiero que haya un servidor que lleve el control del juego y de
 _Yo como jugador quiero armar palabras de forma vertical y horizontal en el tablero con las fichas que tenga disponibles para aprovechar mejor el espacio._
 ## **12. Fichas Puntaje.**
 _Yo como jugador quiero que las fichas tengan puntajes según su frecuencia de aparición, para hacer el juego más competitivo._
-## **13. Puntaje**
+## **13. Puntaje.**
 _Yo como jugador quiero ir ganando puntos según el tipo de letra que tengan las fichas de las cuales están construidas las palabras para mejorar mi creatividad._
 ## **14. Comodín.**
 _Yo como jugador quiero fichas comodín para la formación de palabras._
