@@ -1,1 +1,1 @@
-![](blob:https://web.whatsapp.com/add1122e-e74e-4987-a6ab-9052000cdfd8)
+![](https://www.lucidchart.com/documents/edit/4f5f6d62-77e5-4c0a-8761-3bc17578a556/0?shared=true&)
