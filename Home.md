@@ -1,3 +1,6 @@
+
+***
+
 Instituto Tecnológico de Costa Rica
 
 Escuela de ingeniería en computadores
@@ -14,3 +17,5 @@ Shakime Richards Sparks – 2018170667
 Brayan León Urbina – 2018234632                                 
 Jeymar Jafer Dixon Solano  – 2018220217                               
 I Semestre 2019
+***
+
