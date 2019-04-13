@@ -1,0 +1,1 @@
+hay algunos problemas con las letras especiales como la Ñ que el ingles al no tenerla la suele cambiar por otros simbolos y podría no detectarla correctamente
