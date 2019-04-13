@@ -1,9 +1,5 @@
-## *Feature*
-## **Yo como usuario, jugador, cliente, etc.... quiero...para....*
-
-
 # 1. Pantalla Inicial
-### Yo como usuario quiero una pantalla inicial para poder empezar a jugar.
+## Yo como jugador quiero una pantalla de inicio para registrarme.
 
 # 2. Pantalla Espera
-### Yo como usuario quiero una pantalla de espera para poder saber cuándo no es mi turno.
+## Yo como usuario quiero una pantalla de espera para poder saber cuándo no es mi turno.
